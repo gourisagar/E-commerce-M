@@ -1,0 +1,80 @@
+<header class="navbar">
+  <div class="nav-container">
+
+    <!-- Logo -->
+    <div class="logo">
+      🛒 <span>Shopcart</span>
+    </div>
+
+    <!-- Menu -->
+    <nav class="nav-links">
+      <!-- <a href="#">Categories ▾</a> -->
+
+    <div class="nav-item dropdown"
+     (mouseenter)="isOpen = true"
+     (mouseleave)="isOpen = false">
+
+  <a class="nav-link">
+    Categories ▾
+  </a>
+
+  <!-- Dropdown -->
+  <div class="dropdown-menu" *ngIf="isOpen">
+
+    <a routerLink="/category/girls">Girls</a>
+    <a routerLink="/category/boys">Boys</a>
+    <a routerLink="/category/furniture">Furniture</a>
+
+
+  </div>
+</div>
+
+      <a href="#">Deals</a>
+      <a href="#">What's New</a>
+      <a href="#">Delivery</a>
+    </nav>
+
+    <!-- Search -->
+    <div class="search-box">
+      <input type="text" placeholder="Search Product" [(ngModel)]="searchText" (input)="onSearch()">
+      <span class="search-icon" *ngIf="searchText" (click)="clearSearch()">🔍</span>
+    </div>
+
+    <div class="search-results" *ngIf="filteredImage.length > 0">
+      <div class="Product-cart" *ngFor="let img of filteredImage">
+        <div class="image-wrapper">
+          <img [src]="img.img" width="150">
+          <div class="wishlist-icon" (click)="toggleWishlist(img); $event.stopPropagation()">
+            <span [class.filled]="wishlist.isInWishlist(img)">
+              ♥
+            </span>
+          </div>
+        </div>
+        <div class="info">
+          <p class="category">{{ img.category }}</p>
+          <p class="price">₹{{ img.price }}</p>
+          <button (click)="addToCart(img)">
+            {{ img.isInCart ? 'Added' : 'Add to Cart'}}
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <!-- <a routerLink="account">👤Account</a> | -->
+
+      <!-- <button (click)="loginUser()">
+    <a routerLink="account">👤Account</a> | 
+  </button> -->
+
+      <a (click)="loginUser()" routerLink="account">👤Account</a> |
+
+      <a (click)="toggleWishlist(img)" routerLink="wishlist">❤️ Wishlist</a> |
+      <a routerLink="cart">🛒Cart</a>
+    </div>
+
+    <!-- <router-outlet></router-outlet> -->
+
+
+  </div>
+</header>

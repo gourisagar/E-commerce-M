@@ -1,0 +1,25 @@
+<!-- <p>category works!</p> -->
+
+
+<!-- <h2>{{ categoryType | titlecase }}</h2> -->
+
+<div class="Product-grid">
+  <div *ngFor="let img of filteredImages" class="product-card">
+  <div class="image-wrapper">
+    <img [src]="img.img" width="">
+
+  
+  <div class="wishlist-icon" (click)="toggleWishlist(img); $event.stopPropagation()">
+  <span [class.filled]="wishlist.isInWishlist(img)">
+      ♥
+  </span>
+  </div>
+  </div>
+  <p>{{ img.category }}</p><br>
+  <p><button>₹{{ img.price }}</button></p><br>
+  <button>Add to cart</button>
+</div>
+</div>
+
+
+

@@ -1,0 +1,11 @@
+<!-- <h2>Your Cart</h2> -->
+
+<!-- <div *ngIf="cart.cartItems().length === 0">
+  Cart is empty
+</div> -->
+
+<div *ngFor="let item of cart.cartItems()">
+  <img [src]="item.img" width="120">
+  <p>{{ item.category }}</p>
+  <p>₹{{ item.price }}</p>
+</div>

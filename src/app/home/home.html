@@ -1,0 +1,360 @@
+<!-- <h2>Today is my first day!!</h2>
+<h3>Home page</h3> -->
+
+
+<!-- <button (click)="addToCart(img1)">Add to Cart</button> -->
+
+
+<div class="part1">
+  <img [src]="imgpath" alt=""  width="1500px" height="500px"  >
+</div>
+
+<br>
+
+<h2>Shop Our Top Categories</h2>
+<br>
+
+
+<div class="part1">
+  <div class="box1">
+    <div class="box-image">
+      <img [src]="img1" alt="" width="250px" height="300px">
+    </div>
+  </div>
+
+  <div class="box2">
+    <div class="box-image">
+      <img [src]="img2" alt="" width="250px" height="300px">
+    </div>
+  </div>
+
+  <div class="box3">
+    <div class="box-image">
+      <img [src]="img3" alt="" width="250px" height="300px">
+    </div>
+  </div>
+
+  <div class="box4">
+    <div class="box-image">
+      <img [src]="img4" alt="" width="250px" height="300px">
+    </div>
+  </div>
+
+  <div class="box5">
+    <div class="box-image">
+      <img [src]="img5" alt="" width="250px" height="300px">
+    </div>
+  </div>
+</div>
+
+<br>
+<h2>Today Best Deals For You!</h2>
+
+ <!-- <button (click)="scrollLeft()">◀</button> -->
+
+<div class="deal-slider" #slider>
+  <div class="deal-card" *ngFor="let item of deals">
+    <img [src]="item.img">
+    <h4>{{ item.category }}</h4>
+    <p>₹{{ item.price }}</p>
+  </div>
+</div>
+
+<!-- <button (click)="scrollRight()">▶</button> -->
+
+
+
+
+
+ <!-- <div class="part2">
+  <div class="box1">
+    <div class="box-image">
+      <img [src]="img6" alt="" width="350px" height="300px">
+      <h3>HomePod mini</h3>
+      <p>5 Colors Available</p>
+      <input placeholder="Add to card">
+    </div>
+    </div>
+
+   <div class="box2">
+    <div class="box-image">
+      <img [src]="img7" alt="" width="350px" height="300px">
+      <h3>Instax mini 9</h3>
+      <p>Selfie mode and selfie mirror, Macro mode</p>
+      <input placeholder="Add to card">
+    </div>
+   </div>
+
+    <div class="box3">
+    <div class="box-image">
+      <img [src]="img8" alt="" width="350px" height="300px">
+      <h3>Base Camp Duffel M</h3>
+      <h5>Coler - Submit Gold Swirl - TNF Black</h5>
+      <input placeholder="Add to card">
+    </div>
+    </div>
+
+    <div class="box4">
+    <div class="box-image">
+      <img [src]="img9" alt="" width="350px" height="300px">
+      <h3>Tote Medium</h3>
+      <h5>Canvas, full grain leather</h5>
+      <input placeholder="Add to card">
+    </div>
+    </div>
+ 
+</div>  -->
+<br>
+<hr>
+
+<br>
+<!-- yaha choose brand ki image lagegi -->
+<!-- <div class="part3">
+  <div class="box-image">
+    <h3>Choose By Brand</h3>
+  </div>
+</div> -->
+
+ <div class="brand-section">
+    <h2>Choose By Brand</h2>
+
+    <div class="brand-grid">
+
+      <div class="brand-card active">
+        <img [src]="image1">
+        <div>
+          <h4>Staples</h4>
+          <p>Delivery within 24 hours</p>
+        </div>
+      </div>
+
+      <div class="brand-card active">
+        <img [src]="image2">
+        <div>
+          <h4>Sprouts</h4>
+          <p>Delivery within 24 hours</p>
+        </div>
+      </div>
+
+      <div class="brand-card active">
+        <img [src]="image3">
+        <div>
+          <h4>Grocery outlet</h4>
+          <p>Delivery within 24 hours</p>
+        </div>
+      </div>
+
+      <div class="brand-card active">
+        <img [src]="image4">
+        <div>
+                    <h4>Mollie stones</h4>
+          <p>Delivery within 24 hours</p>
+        </div>
+      </div>
+
+      <div class="brand-card active">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Target_Corporation_logo_%28vector%29.svg/512px-Target_Corporation_logo_%28vector%29.svg.png">
+        <div>
+                    <h4>Target</h4>
+          <p>Delivery within 24 hours</p>
+        </div>
+      </div>
+
+      <div class="brand-card active">
+        <img [src]="image5">
+        <div>
+                    <h4>Sports Basement</h4>
+          <p>Delivery within 24 hours</p>
+        </div>
+      </div>
+
+      <div class="brand-card active">
+        <img [src]="image6">
+        <div>
+                    <h4>Countainer Store</h4>
+          <p>Delivery within 24 hours</p>
+        </div>
+      </div>
+
+      <div class="brand-card active">
+        <img [src]="image7">
+        <div>
+          <h4>BevMo!</h4>
+          <p>Delivery within 24 hours</p>
+        </div>
+      </div>
+
+
+      
+
+    </div>
+  </div>
+
+
+
+<br>
+
+<div class="case">
+  <img [src]="img10" alt="" width="1400px" height="300px">
+</div>
+
+
+<br>
+
+<h2>Most Selling Product</h2>
+<br>
+<div class="part4">
+    <div class="box1">
+    <div class="box-image">
+      <img [src]="img11" alt="" width="350px" height="300px">
+      <h3>Maria B Luxury</h3>
+      <h5>Purple Luxury suit</h5>
+      <input placeholder="Add to card">
+    </div>
+    </div>
+
+    <div class="box1">
+    <div class="box-image">
+      <img [src]="img12" alt="" width="350px" height="300px">
+      <h3>Hand Watch</h3>
+      <h5>Citizen 650M, W-69g</h5>
+      <input placeholder="Add to card">
+    </div>
+    </div>
+
+    <div class="box1">
+    <div class="box-image">
+      <img [src]="img13" alt="" width="350px" height="300px">
+      <h3>adidas Sneakesr</h3>
+      <h5>x Sean Wotherspoon Superstar sneakers</h5>
+      <input placeholder="Add to card">
+    </div>
+    </div>
+
+    <div class="box1">
+    <div class="box-image">
+      <img [src]="img14" alt="" width="350px" height="300px">
+      <h3>Pendleton Water Bottle</h3>
+      <h5>Stainless steel, Food safe, Hand wash</h5>
+      <input placeholder="Add to card">
+    </div>
+    </div>
+</div>
+<br>
+<hr>
+<br>
+
+<h2>Trending Products For You!</h2>
+<br>
+
+<div class="part5">
+  <div class="box1">
+    <div class="box-image">
+      <img [src]="img15" alt="" width="750px" height="300px">
+      <h4>Furniture Village</h4>
+      <p>Delivery with in 24 hours</p>
+      <input placeholder="Shop Now">
+    </div>
+  </div>
+
+  <div class="box1">
+    <div class="box-image">
+      <img [src]="img16" alt="" width="750px" height="300px">
+      <h4>Fashion World</h4>
+      <p>Delivery with in 24 hours</p>
+      <input placeholder="Shop Now">
+    </div>
+  </div>
+</div>
+
+<br>
+<br>
+
+<h2>Best Selling Store</h2>
+<br>
+
+<div class="part6">
+  <div class="box1">
+    <div class="image-box">
+      <img [src]="img17" alt="" width="350px" height="300px">
+      <h4>Staples</h4>
+      <p>Bag * Perfume</p>
+      <p class="pink">Delivery with in 24 hours</p>
+    </div>
+  </div>
+
+  <div class="box1">
+    <div class="image-box">
+      <img [src]="img18" alt="" width="350px" height="300px">
+      <h4>Now Delivery</h4>
+      <p>Mobil * Godgets</p>
+      <p class="pink">Delivery with in 24 hours</p>
+    </div>
+  </div>
+
+  <div class="box1">
+    <div class="image-box">
+      <img [src]="img19" alt="" width="350px" height="300px">
+      <h4>Bevmo</h4>
+      <p>Cosmetics * Mackup</p>
+      <p class="pink">Delivery with in 24 hours</p>
+    </div>
+  </div>
+
+  <div class="box1">
+    <div class="image-box">
+      <img [src]="img20" alt="" width="350px" height="300px">
+      <h4>Quicklly</h4>
+      <p>Shoe * Sneakers</p>
+      <p class="pink">Delivery with in 24 hours</p>
+    </div>
+  </div>
+</div>
+
+<br>
+<br>
+
+<h2>Services To Help You Shop</h2>
+
+<br>
+
+<div class="part7">
+  <div>
+    <div class="dd"><br><h2>Frequently Asked<br>Questions</h2> <br>
+    <p>Update on safe Shopping in our Store</p>
+    </div>
+    <div class="hov">
+      <img [src]="image8" alt="" width="450px" height="300px">
+    </div>
+  </div>
+
+  <div>
+    <div class="dd"><br><h2>Frequently Asked <br> Questions</h2>
+      <br>
+    <p>Update on safe Shopping in our Store</p>
+    </div>
+    <div class="hov">
+      <img [src]="image9" alt=""  width="450px" height="300px">
+    </div>
+  </div>
+
+  <div>
+    <div class="dd"><br><h2>Frequently Asked <br> Questions</h2> <br>
+    <p>Update on safe Shopping in our Store</p>
+    </div>
+    <div class="hov">
+      <img [src]="image10" alt=""  width="450px" height="300px">
+    </div>
+  </div>
+
+</div>
+
+<br>
+<br>
+
+
+
+
+
+
+

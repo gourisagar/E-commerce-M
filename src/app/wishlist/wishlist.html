@@ -1,0 +1,14 @@
+<!-- <h4>Wishlist Page</h4>
+<i 
+  class="fa fa-heart"
+  [ngStyle]="{ color: wishlist.isInWishlist(img) ? 'red' : 'gray' }"
+  (click)="toggleWishlist(img)">
+</i> -->
+
+
+<div *ngFor="let item of wishlist.wishlistItems()">
+  <img [src]="item.img" width="120">
+  <p>{{ item.category }}</p>
+  <p>₹{{ item.price }}</p>
+</div>
+    

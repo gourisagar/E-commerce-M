@@ -57,6 +57,15 @@
     <img [src]="item.img">
     <h4>{{ item.category }}</h4>
     <p>₹{{ item.price }}</p>
+
+  <div class="wishlist-icon"
+       (click)="toggleWishlist(item)">
+    <span [class.filled]="wishlist.isInWishlist(item)">
+      ♥
+    </span>
+  </div>
+
+
   </div>
 </div>
 
@@ -348,6 +357,8 @@
   </div>
 
 </div>
+
+<!-- <app-wishlist></app-wishlist> -->
 
 <br>
 <br>

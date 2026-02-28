@@ -3,6 +3,8 @@ import { Component, ElementRef, ViewChild } from '@angular/core';
 import { CartService } from '../cart-service';
 import { AuthService } from '../auth-service';
 import { Router } from '@angular/router';
+import { Wishlist } from "../wishlist/wishlist";
+import { WishlistService } from '../wishlist-service';
 
 
 @Component({
@@ -12,6 +14,11 @@ import { Router } from '@angular/router';
   styleUrl: './home.css',
 })
 export class Home {
+
+  constructor(public wishlist: WishlistService) {}
+
+// constructor(public wishlist: Wishlist) {}
+
 // addToCart(arg0: string) {
 // throw new Error('Method not implemented.');
 // }
@@ -68,8 +75,8 @@ export class Home {
 
 
     deals = [
-      {img: 'for1.jpg', category: 'furniture', price: 299},
-      {img: 'for2.jpg', category: 'furniture', price: 299},
+      // {img: 'for1.jpg', category: 'furniture', price: 299},
+      // {img: 'for2.jpg', category: 'furniture', price: 299},
       {img: 'for3.jpg', category: 'furniture', price: 299},
       // {img: 'for4.jpg', category: 'furniture', price: 299},
       // {img: 'for5.jpg', category: 'furniture', price: 299},
@@ -100,6 +107,12 @@ scrollRight() {
 }
 
 
-
+toggleWishlist(product: any) {
+  if (this.wishlist.isInWishlist(product)) {
+    this.wishlist.removeFromWishlist(product);
+  } else {
+    this.wishlist.addToWishlist(product);
+  }
+}
 
 }

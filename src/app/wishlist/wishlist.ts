@@ -12,9 +12,9 @@ export class Wishlist {
 removeFromWishlist(product: any) {
   throw new Error('Method not implemented.');
 }
-addToWishlist(product: any) {
-  throw new Error('Method not implemented.');
-}
+// addToWishlist(product: any) {
+//   throw new Error('Method not implemented.');
+// }
 // item: any;
 
   

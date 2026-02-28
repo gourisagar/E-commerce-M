@@ -257,3 +257,29 @@ body {
   object-fit: cover;
   border-radius: 6px;
 }
+
+.deal-card {
+  position: relative;
+}
+
+.wishlist-icon {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.wishlist-icon span {
+  color: gray;
+}
+
+.wishlist-icon span.filled {
+  color: red;
+}
